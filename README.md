@@ -25,6 +25,12 @@ Financial backend services
 
 ### Open Source
 
+**vLLM**
+
+- Merged: [#72034](https://github.com/vllm-project/vllm/pull/72034) Support SigLIP2 NaFlex embedding models
+
+Adds text and image embedding serving for the SigLIP2 NaFlex checkpoints, which keep each image's aspect ratio, for multimodal search over live streams.
+
 **Apache Kafka**
 
 - Merged: [#24007](https://github.com/apache/kafka/pull/24007) Replace try/fail/catch with assertThrows in SASL client tests
