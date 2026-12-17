@@ -44,10 +44,10 @@ The two class loader fixes come from running Kafka clients with SASL/OAUTHBEARER
 | Area | |
 |---|---|
 | AI / ML | LLM serving (vLLM, SGLang, KServe), ASR, embeddings, recommender systems |
-| Streaming / Data | Kafka, Flink, Iceberg, Hive |
-| Backend | Kotlin, Java, TypeScript, Spring, Node.js |
+| Streaming / Data | Kafka, Flink, Iceberg, Hive(Tez), Spark |
+| Backend | Kotlin, Java, Python, Node.js |
 | Infra | Kubernetes, Docker, Prometheus, Grafana, Kerberos |
-| Storage | MySQL, MongoDB, Aerospike, Elasticsearch |
+| Storage | MySQL, MongoDB, PostgreSQL, Aerospike, Elasticsearch |
 
 ### Links
 
