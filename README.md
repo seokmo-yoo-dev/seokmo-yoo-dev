@@ -43,7 +43,7 @@ The two class loader fixes come from running Kafka clients with SASL/OAUTHBEARER
 
 | Area | |
 |---|---|
-| AI / ML | LLM serving (vLLM, SGLang, KServe), Finetuning(LoRA), ASR, embeddings, recommender systems(retrieval, rank) |
+| AI / ML | RecSys(retrieval, rank), LLM serving (vLLM, KServe), Finetuning(LoRA), ASR, embeddings |
 | Streaming / Data | Kafka, Flink, Hadoop, Hive(Tez), Spark, Iceberg |
 | Backend | Kotlin, Java, Python, Node.js |
 | Infra | Kubernetes, Docker, Prometheus, Grafana, Kerberos |
