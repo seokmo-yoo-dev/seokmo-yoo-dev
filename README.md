@@ -33,11 +33,11 @@ Adds text and image embedding serving for the SigLIP2 NaFlex checkpoints, which 
 
 **Apache Kafka**
 
+- Merged: [#23393](https://github.com/apache/kafka/pull/23393) KAFKA-21043, do not share `LoginManager` across class loaders
 - Merged: [#24007](https://github.com/apache/kafka/pull/24007) Replace try/fail/catch with assertThrows in SASL client tests
-- In review: [#23393](https://github.com/apache/kafka/pull/23393) KAFKA-21043, do not share `LoginManager` across class loaders
 - In review: [#23394](https://github.com/apache/kafka/pull/23394) KAFKA-14102, create the OAUTHBEARER `SaslClient` from the local factory
 
-The two fixes in review come from running Kafka clients with SASL/OAUTHBEARER in Flink session clusters, where each job has its own class loader.
+The two class loader fixes come from running Kafka clients with SASL/OAUTHBEARER in Flink session clusters, where each job has its own class loader.
 
 ### Skills
 
