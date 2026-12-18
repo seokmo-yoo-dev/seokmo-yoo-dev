@@ -28,8 +28,11 @@ Financial backend services
 **vLLM**
 
 - Merged: [#72034](https://github.com/vllm-project/vllm/pull/72034) Support SigLIP2 NaFlex embedding models
+- In review: [#75413](https://github.com/vllm-project/vllm/pull/75413) Ergo: Add pipeline parallelism support
 
 Adds text and image embedding serving for the SigLIP2 NaFlex checkpoints, which keep each image's aspect ratio, for multimodal search over live streams.
+
+Adds pipeline parallelism to Ergo, a 1.1T MoE model too large for one 8x H100 node. Two nodes serve it as TP8 x PP2 instead of DP2 x TP8, with 0.56x the TPOT and 1.8x the throughput at the same GSM8K accuracy.
 
 **Apache Kafka**
 
